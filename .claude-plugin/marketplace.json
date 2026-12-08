@@ -1,6 +1,6 @@
 {
-  "name": "sheraveer-local",
-  "owner": { "name": "Sheraveer Ghale" },
+  "name": "Your-Name",
+  "owner": { "name": "Arthur" },
   "plugins": [
     { "name": "history-video-studio", "source": "./", "description": "Video production for any topic with a learning channel memory." }
   ]
